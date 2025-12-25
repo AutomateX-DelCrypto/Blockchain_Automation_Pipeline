@@ -1,0 +1,40 @@
+{
+  "name": "blockchain_automation_pipeline",
+  "version": "2.0.0",
+  "description": "Ultimate Blockchain Automation Pipeline - AI-powered multi-chain DeFi automation",
+  "type": "module",
+  "main": "dist/index.js",
+  "scripts": {
+    "start": "bun run src/index.ts",
+    "build": "bun build src/index.ts --outdir dist --target node",
+    "typecheck": "tsc --noEmit",
+    "dev": "bun --watch src/index.ts"
+  },
+  "keywords": [
+    "claude",
+    "agent",
+    "web3",
+    "blockchain",
+    "defi",
+    "viem",
+    "aave",
+    "1inch",
+    "lifi",
+    "cross-chain"
+  ],
+  "license": "MIT",
+  "dependencies": {
+    "@anthropic-ai/claude-agent-sdk": "^0.1.76",
+    "zod": "^4.2.1",
+    "viem": "^2.21.0",
+    "@lifi/sdk": "^3.4.0",
+    "graphql-request": "^7.1.0",
+    "graphql": "^16.9.0",
+    "chalk": "^5.3.0",
+    "dotenv": "^16.4.7"
+  },
+  "devDependencies": {
+    "@types/node": "^25.0.3",
+    "typescript": "^5.9.3"
+  }
+}
